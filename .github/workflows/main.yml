@@ -66,4 +66,5 @@ jobs:
           name: BTJoystickBridge-release-unsigned-apk
           path: app/build/outputs/apk/release/*.apk
           retention-days: 30
-          if-no-files-found: error
+          if-no-files-found: errorname: Setup Android SDK
+uses: android-actions/setup-android@v3
